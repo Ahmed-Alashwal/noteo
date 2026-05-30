@@ -1,33 +1,36 @@
-import 'package:flutter/foundation.dart';
+import 'dart:developer';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SimpleBlocObserver extends BlocObserver {
   @override
+  void onChange(BlocBase bloc, Change change) {
+    super.onChange(bloc, change);
+    log(
+      '${bloc.runtimeType} {${change.currentState} → ${change.nextState}}',
+      name: 'Cubit',
+    );
+  }
+
+  @override
   void onCreate(BlocBase bloc) {
     super.onCreate(bloc);
-    debugPrint('$bloc Created Successfully!.');
-  }
-
-  @override
-  void onChange(BlocBase<dynamic> bloc, Change<dynamic> change) {
-    super.onChange(bloc, change);
-    
-    debugPrint('========== ${bloc.runtimeType} ==========');
-    debugPrint('Current: ${change.currentState}');
-    debugPrint('Next:    ${change.nextState}');
-  }
-
-  @override
-  void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
-    super.onError(bloc, error, stackTrace);
-    debugPrint('${bloc.runtimeType} Error Details: \n');
-    debugPrint('Error: $error');
-    debugPrint('Stack trace: $stackTrace');
+    log('${bloc.runtimeType} created', name: 'Cubit');
   }
 
   @override
   void onClose(BlocBase bloc) {
     super.onClose(bloc);
-    debugPrint('$bloc Closed!.');
+    log('${bloc.runtimeType} closed', name: 'Cubit');
+  }
+
+  @override
+  void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
+    super.onError(bloc, error, stackTrace);
+    log(
+      '${bloc.runtimeType} error: $error',
+      name: 'Cubit',
+      error: error,
+      stackTrace: stackTrace,
+    );
   }
 }
