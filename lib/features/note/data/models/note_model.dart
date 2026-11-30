@@ -1,10 +1,15 @@
 import 'package:note_app/features/note/domain/entities/note_entity.dart';
 
 class NoteModel extends NoteEntity {
+  @override
   final String id;
+  @override
   final String title;
+  @override
   final String content;
+  @override
   final DateTime createdAt;
+  @override
   final DateTime updatedAt;
 
   NoteModel({

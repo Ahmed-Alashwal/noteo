@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void colorPrint(String text, {int colorCode = 32}) {
   debugPrint('\x1B[${colorCode}m$text\x1B[0m');

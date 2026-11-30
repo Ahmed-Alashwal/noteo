@@ -1,6 +1,5 @@
 import 'package:bloc/bloc.dart';
 import 'package:meta/meta.dart';
-import 'package:note_app/core/errors/failure.dart';
 import 'package:note_app/features/auth/domain/usecases/auth_register_use_case.dart';
 
 part 'register_state.dart';

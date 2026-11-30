@@ -40,6 +40,8 @@ class ServerFailure extends Failure {
         return ServerFailure(
           errMessage: "Unknown: Oops! there was an error, please try later.",
         );
+      case DioExceptionType.transformTimeout:
+        return ServerFailure(errMessage: "Transform timeout with ApiServer");
       case DioExceptionType.badResponse:
         return ServerFailure.fromBadResponse(
           statusCode: e.response!.statusCode!,

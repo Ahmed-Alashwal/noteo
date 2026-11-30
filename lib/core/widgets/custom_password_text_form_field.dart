@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:note_app/core/constants/strings.dart';
 import 'package:note_app/core/utils/functions/validators.dart';

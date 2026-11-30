@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:note_app/core/constants/colors.dart';
 import 'package:note_app/core/widgets/custom_app_bar.dart';
 import 'package:note_app/features/note/domain/entities/note_entity.dart';
