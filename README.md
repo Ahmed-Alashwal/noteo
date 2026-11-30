@@ -45,12 +45,12 @@ Noteo is more than a simple notes app. It features a complete authentication sys
 
 ## Features
 
-- [x] Register & Login
-- [x] Logout
-- [x] Create, Read, Update, Delete notes
-- [x] Dual-write — every action saved locally and sent to server simultaneously
-- [x] Auto-validation on all form fields
-- [x] Secure token storage
+- ✅ Register & Login
+- ✅ Logout
+- ✅ Create, Read, Update, Delete notes
+- ✅ Dual-write — every action saved locally and sent to server simultaneously
+- ✅ Auto-validation on all form fields
+- ✅ Secure token storage
 
 ---
 
